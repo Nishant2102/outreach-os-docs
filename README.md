@@ -1,3 +1,5 @@
-# OutReach OS Documentation
+# OutReach OS
 
-This repository contains the public documentation for the personal OutReach OS application.
+[Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md)
+
+These are the public documents for my personal OutReach OS app.
